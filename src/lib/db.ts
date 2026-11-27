@@ -14,6 +14,10 @@ const MYSQL_RETRY_COOLDOWN_MS = 15_000;
 async function resolveStore(): Promise<RelevoStore> {
   const mode = (process.env.DB_MODE || 'auto').toLowerCase();
 
+  if (mode === 'local') {
+    return new LocalFallbackStore('Modo local activo en la nube (DB_MODE=local)');
+  }
+
   if (globalThis.__relevoMysqlStorePromise) {
     return globalThis.__relevoMysqlStorePromise;
   }

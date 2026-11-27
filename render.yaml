@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: relevo2034
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/overview
+    envVars:
+      - key: DB_MODE
+        value: local
+      - key: AUTH_SECRET
+        generateValue: true

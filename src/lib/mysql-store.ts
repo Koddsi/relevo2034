@@ -200,19 +200,24 @@ export class MySQLStore implements RelevoStore {
     const user = process.env.DB_USER || 'root';
     const password = process.env.DB_PASSWORD || '';
     const database = process.env.DB_NAME || 'relevo2034';
+    const useSsl = (process.env.DB_SSL || '').toLowerCase() === 'true';
+    const sslOption = useSsl ? { rejectUnauthorized: false } : undefined;
 
-    // Ensure database exists first
+    // Ensure database exists first (managed cloud MySQL may restrict CREATE DATABASE)
     const bootstrapConn = await mysql.createConnection({
       host,
       port,
       user,
       password,
+      ssl: sslOption,
       connectTimeout: 2500,
     });
     try {
       await bootstrapConn.query(
         `CREATE DATABASE IF NOT EXISTS \`${database.replace(/`/g, '')}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
       );
+    } catch {
+      // Cloud DB users often have permissions restricted to an already-provisioned schema
     } finally {
       await bootstrapConn.end();
     }
@@ -223,6 +228,7 @@ export class MySQLStore implements RelevoStore {
       user,
       password,
       database,
+      ssl: sslOption,
       waitForConnections: true,
       connectionLimit: 10,
       connectTimeout: 3000,
