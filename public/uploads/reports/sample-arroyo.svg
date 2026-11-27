@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F1F5F4"/>
+  <path d="M0 295 Q220 265 440 305 T800 285 L800 520 L0 520 Z" fill="#E4E8E7"/>
+  <path d="M90 520 C210 410 380 390 560 320 L740 320 C610 420 510 460 440 520 Z" fill="#C7DFEE"/>
+  <g>
+    <rect x="260" y="385" width="44" height="24" rx="8" fill="#EA580C" transform="rotate(-12 260 385)"/>
+    <rect x="355" y="355" width="52" height="28" rx="9" fill="#D97706" transform="rotate(8 355 355)"/>
+    <circle cx="455" cy="348" r="15" fill="#DC2626"/>
+    <rect x="495" y="330" width="38" height="22" rx="6" fill="#71717A" transform="rotate(-8 495 330)"/>
+  </g>
+  <rect x="32" y="28" width="286" height="42" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <circle cx="56" cy="49" r="6" fill="#EA580C"/>
+  <text x="72" y="54" fill="#18181B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ARROYO CON RESIDUOS · DEMO</text>
+  <text x="36" y="486" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Evidencia ilustrativa inicial · RELEVO 2034 Barranquilla Limpia</text>
+</svg>

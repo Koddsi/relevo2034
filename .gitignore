@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.env.local
+tsconfig.tsbuildinfo
+next-env.d.ts
+public/uploads/reports/*
+!public/uploads/reports/.gitkeep
+!public/uploads/reports/sample-*.svg
+*.log

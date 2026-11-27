@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F3F6F5"/>
+  <g transform="translate(150, 145)">
+    <rect x="0" y="40" width="135" height="210" rx="16" fill="#1B6B50"/>
+    <rect x="175" y="40" width="135" height="210" rx="16" fill="#27272A"/>
+    <rect x="350" y="40" width="135" height="210" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="3"/>
+    <text x="67" y="155" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">PET</text>
+    <text x="242" y="155" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">VIDRIO</text>
+    <text x="417" y="155" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="22" font-weight="700">LATAS</text>
+  </g>
+  <rect x="32" y="28" width="295" height="42" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <circle cx="56" cy="49" r="6" fill="#1B6B50"/>
+  <text x="72" y="54" fill="#18181B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ESTACIÓN RELEVO ECO · DEMO</text>
+  <text x="36" y="486" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Entrega de material aprovechable verificada · EcoPuntos</text>
+</svg>

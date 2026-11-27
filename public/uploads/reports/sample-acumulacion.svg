@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F4F5F4"/>
+  <rect x="0" y="310" width="800" height="210" fill="#E4E4E7"/>
+  <rect x="0" y="292" width="800" height="22" fill="#D4D4D8"/>
+  <g>
+    <ellipse cx="290" cy="315" rx="58" ry="42" fill="#3F3F46"/>
+    <ellipse cx="385" cy="305" rx="64" ry="48" fill="#52525B"/>
+    <ellipse cx="485" cy="322" rx="56" ry="38" fill="#3F3F46"/>
+    <rect x="340" y="275" width="46" height="26" rx="8" fill="#CA8A04"/>
+    <rect x="445" y="295" width="42" height="22" rx="8" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  </g>
+  <rect x="32" y="28" width="315" height="42" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <circle cx="56" cy="49" r="6" fill="#CA8A04"/>
+  <text x="72" y="54" fill="#18181B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ACUMULACIÓN DE RESIDUOS · DEMO</text>
+  <text x="36" y="486" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Evidencia ilustrativa inicial · RELEVO 2034 Barranquilla Limpia</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F4F5F4"/>
+  <rect x="0" y="210" width="800" height="310" fill="#E4E4E7"/>
+  <rect x="0" y="196" width="800" height="20" fill="#D4D4D8"/>
+  <rect x="240" y="285" width="320" height="140" rx="12" fill="#27272A" stroke="#71717A" stroke-width="4"/>
+  <g stroke="#52525B" stroke-width="8">
+    <line x1="275" y1="295" x2="275" y2="415"/><line x1="315" y1="295" x2="315" y2="415"/>
+    <line x1="355" y1="295" x2="355" y2="415"/><line x1="395" y1="295" x2="395" y2="415"/>
+    <line x1="435" y1="295" x2="435" y2="415"/><line x1="475" y1="295" x2="475" y2="415"/>
+    <line x1="515" y1="295" x2="515" y2="415"/>
+  </g>
+  <g>
+    <ellipse cx="340" cy="340" rx="46" ry="24" fill="#D97706"/>
+    <ellipse cx="430" cy="360" rx="54" ry="26" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+    <rect x="380" y="310" width="44" height="20" rx="8" fill="#2563EB" transform="rotate(-14 380 310)"/>
+    <circle cx="485" cy="340" r="16" fill="#DC2626"/>
+  </g>
+  <rect x="32" y="28" width="305" height="42" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <circle cx="56" cy="49" r="6" fill="#D97706"/>
+  <text x="72" y="54" fill="#18181B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ALCANTARILLA OBSTRUIDA · DEMO</text>
+  <text x="36" y="486" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Evidencia ilustrativa inicial · RELEVO 2034 Barranquilla Limpia</text>
+</svg>
