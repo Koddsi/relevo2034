@@ -195,13 +195,32 @@ export class MySQLStore implements RelevoStore {
   }
 
   static async connectAndInitialize(): Promise<MySQLStore> {
-    const host = process.env.DB_HOST || '127.0.0.1';
-    const port = Number(process.env.DB_PORT || 3306);
-    const user = process.env.DB_USER || 'root';
-    const password = process.env.DB_PASSWORD || '';
-    const database = process.env.DB_NAME || 'relevo2034';
-    const useSsl = (process.env.DB_SSL || '').toLowerCase() === 'true';
-    const sslOption = useSsl ? { rejectUnauthorized: false } : undefined;
+    let host = process.env.DB_HOST || '127.0.0.1';
+    let port = Number(process.env.DB_PORT || 3306);
+    let user = process.env.DB_USER || 'root';
+    let password = process.env.DB_PASSWORD || '';
+    let database = process.env.DB_NAME || 'relevo2034';
+    let useSsl = (process.env.DB_SSL || '').toLowerCase() === 'true';
+
+    const urlStr = process.env.MYSQL_URL || process.env.DATABASE_URL;
+    if (urlStr && !process.env.DB_HOST) {
+      const parsed = new URL(urlStr);
+      host = parsed.hostname || host;
+      port = parsed.port ? Number(parsed.port) : port;
+      user = decodeURIComponent(parsed.username || user);
+      password = decodeURIComponent(parsed.password || password);
+      const dbPath = parsed.pathname.replace(/^\//, '');
+      if (dbPath) database = dbPath;
+      if (parsed.searchParams.get('ssl') || parsed.searchParams.get('sslaccept')) {
+        useSsl = true;
+      }
+    }
+
+    const isRemote = host !== '127.0.0.1' && host !== 'localhost';
+    const timeoutMs = isRemote ? 8000 : 2500;
+    const sslOption = useSsl
+      ? { minVersion: 'TLSv1.2' as const, rejectUnauthorized: false }
+      : undefined;
 
     // Ensure database exists first (managed cloud MySQL may restrict CREATE DATABASE)
     const bootstrapConn = await mysql.createConnection({
@@ -210,7 +229,7 @@ export class MySQLStore implements RelevoStore {
       user,
       password,
       ssl: sslOption,
-      connectTimeout: 2500,
+      connectTimeout: timeoutMs,
     });
     try {
       await bootstrapConn.query(
@@ -231,7 +250,7 @@ export class MySQLStore implements RelevoStore {
       ssl: sslOption,
       waitForConnections: true,
       connectionLimit: 10,
-      connectTimeout: 3000,
+      connectTimeout: timeoutMs,
       timezone: 'Z',
     });
 
